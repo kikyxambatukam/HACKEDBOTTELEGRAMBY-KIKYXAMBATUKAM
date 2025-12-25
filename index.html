@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HACKED BOT😹</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Courier New', monospace;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #000000 0%, #330066 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #ff33ff;
+        }
+        
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.9);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 
+                0 0 40px #ff00ff,
+                0 0 80px rgba(255, 0, 255, 0.4);
+            border: 2px solid #ff00ff;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #00ffff;
+        }
+        
+        .title {
+            font-size: 3.2rem;
+            color: #ff00ff;
+            text-shadow: 
+                0 0 15px #ff00ff,
+                0 0 30px #ff00ff;
+            margin-bottom: 5px;
+            letter-spacing: 3px;
+        }
+        
+        .title-emoji {
+            font-size: 3.8rem;
+            display: block;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .subtitle {
+            color: #00ffff;
+            font-size: 1.1rem;
+            opacity: 0.8;
+            margin-top: 10px;
+        }
+        
+        .section {
+            margin-bottom: 25px;
+            background: rgba(255, 0, 255, 0.08);
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 0, 255, 0.3);
+        }
+        
+        .section-title {
+            color: #00ffcc;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-transform: uppercase;
+        }
+        
+        .section-title::before {
+            content: '🔥';
+            color: #ff9900;
+        }
+        
+        .input-group {
+            margin-bottom: 15px;
+        }
+        
+        .input-label {
+            display: block;
+            color: #ffff00;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        
+        .input-field {
+            width: 100%;
+            padding: 12px 15px;
+            background: rgba(0, 255, 255, 0.1);
+            border: 1px solid #00ffff;
+            border-radius: 5px;
+            color: #fff;
+            font-size: 16px;
+            font-family: 'Courier New', monospace;
+            transition: all 0.3s;
+        }
+        
+        .input-field:focus {
+            outline: none;
+            border-color: #ff00ff;
+            box-shadow: 0 0 15px #ff00ff;
+            background: rgba(255, 0, 255, 0.1);
+        }
+        
+        .counter {
+            text-align: right;
+            font-size: 12px;
+            color: #888;
+            margin-top: 5px;
+        }
+        
+        /* PHOTO UPLOAD AREA */
+        .photo-upload-area {
+            border: 3px dashed #00ffff;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            background: rgba(0, 255, 255, 0.05);
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-bottom: 15px;
+        }
+        
+        .photo-upload-area:hover {
+            border-color: #ff00ff;
+            background: rgba(255, 0, 255, 0.05);
+            transform: scale(1.02);
+        }
+        
+        .upload-icon {
+            font-size: 3rem;
+            color: #00ffff;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .upload-text {
+            color: #ffff00;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .upload-subtext {
+            color: #888;
+            font-size: 0.9rem;
+        }
+        
+        .preview-container {
+            margin-top: 20px;
+            display: none;
+        }
+        
+        .photo-preview {
+            max-width: 150px;
+            max-height: 150px;
+            border-radius: 10px;
+            border: 2px solid #00ffff;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+            margin: 0 auto;
+            display: block;
+        }
+        
+        .preview-info {
+            text-align: center;
+            margin-top: 10px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        
+        .file-input {
+            display: none;
+        }
+        
+        .btn {
+            padding: 12px 20px;
+            background: linear-gradient(45deg, #ff00ff, #00ffff);
+            border: none;
+            border-radius: 5px;
+            color: #000;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 10px;
+            width: 100%;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(255, 0, 255, 0.7);
+        }
+        
+        .btn:active {
+            transform: translateY(-1px);
+        }
+        
+        .btn-save {
+            background: linear-gradient(45deg, #00ff00, #00cc00);
+        }
+        
+        .btn-spam {
+            background: linear-gradient(45deg, #ff00ff, #cc00cc);
+        }
+        
+        .btn-stop {
+            background: linear-gradient(45deg, #ff0000, #cc0000);
+        }
+        
+        .btn-update {
+            background: linear-gradient(45deg, #ffff00, #ffcc00);
+            color: #000;
+        }
+        
+        .btn-rename {
+            background: linear-gradient(45deg, #9900ff, #cc66ff);
+        }
+        
+        .btn-photo {
+            background: linear-gradient(45deg, #ff6600, #ffcc00);
+            color: #000;
+        }
+        
+        /* INFO BOX */
+        .info-box {
+            background: rgba(0, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #00ffff;
+            margin-top: 15px;
+        }
+        
+        .info-title {
+            color: #ffff00;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #00ffff;
+            padding-bottom: 5px;
+        }
+        
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed rgba(0, 255, 255, 0.3);
+        }
+        
+        .info-label {
+            color: #00ffcc;
+            font-weight: bold;
+        }
+        
+        .info-value {
+            color: #ffff00;
+            font-family: monospace;
+        }
+        
+        .bot-photo {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 2px solid #ff00ff;
+            object-fit: cover;
+        }
+        
+        /* ERROR EXPLANATION BOX */
+        .explanation-box {
+            background: rgba(255, 100, 100, 0.1);
+            border: 1px solid #ff6666;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 20px;
+            animation: fadeIn 0.5s;
+        }
+        
+        .explanation-title {
+            color: #ff6666;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .explanation-title::before {
+            content: '⚠️';
+        }
+        
+        .explanation-list {
+            color: #ffaaaa;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            padding-left: 20px;
+        }
+        
+        .explanation-list li {
+            margin-bottom: 8px;
+        }
+        
+        .solution-box {
+            background: rgba(100, 255, 100, 0.1);
+            border: 1px solid #66ff66;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 15px;
+        }
+        
+        .solution-title {
+            color: #66ff66;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .solution-title::before {
+            content: '✅';
+        }
+        
+        .solution-list {
+            color: #aaffaa;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            padding-left: 20px;
+        }
+        
+        .api-method {
+            background: rgba(255, 255, 100, 0.1);
+            border: 1px solid #ffff66;
+            border-radius: 5px;
+            padding: 10px;
+            margin-top: 10px;
+            font-family: monospace;
+            font-size: 0.8rem;
+            color: #ffffaa;
+        }
+        
+        .status {
+            margin-top: 15px;
+            padding: 12px;
+            border-radius: 8px;
+            display: none;
+            animation: slideIn 0.3s;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(-100px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        .status-success {
+            background: rgba(0, 255, 0, 0.1);
+            border: 1px solid #00ff00;
+            color: #00ff00;
+        }
+        
+        .status-error {
+            background: rgba(255, 0, 0, 0.1);
+            border: 1px solid #ff0000;
+            color: #ff0000;
+        }
+        
+        .status-info {
+            background: rgba(0, 255, 255, 0.1);
+            border: 1px solid #00ffff;
+            color: #00ffff;
+        }
+        
+        .bot-status {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #ff00ff;
+        }
+        
+        .status-indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ff0000;
+            animation: pulse 1s infinite;
+        }
+        
+        .status-indicator.online {
+            background: #00ff00;
+            box-shadow: 0 0 10px #00ff00;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.2); opacity: 0.7; }
+        }
+        
+        .spam-controls {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ff00ff;
+            color: #666;
+            font-size: 12px;
+            text-shadow: 0 0 5px #ff00ff;
+        }
+        
+        .info-note {
+            font-size: 0.9rem;
+            color: #ff9900;
+            margin-top: 5px;
+            font-style: italic;
+        }
+        
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        
+        .dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #00ffff;
+            margin: 0 3px;
+            animation: bounce 1.5s infinite;
+        }
+        
+        .dot:nth-child(2) { animation-delay: 0.2s; }
+        .dot:nth-child(3) { animation-delay: 0.4s; }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .progress-container {
+            background: rgba(0, 255, 255, 0.1);
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 10px;
+            display: none;
+        }
+        
+        .progress-text {
+            color: #00ffff;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            
+            .title {
+                font-size: 2.5rem;
+            }
+            
+            .photo-upload-area {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="title">HACKED BOT</div>
+            <div class="title-emoji">😹</div>
+            <div class="subtitle">FIXED PHOTO UPLOAD + EXPLANATION</div>
+        </div>
+        
+        <!-- Bot Status -->
+        <div id="botStatus" class="bot-status">
+            <div class="status-indicator" id="statusIndicator"></div>
+            <span id="statusText">❌ BOT BELUM TERHUBUNG</span>
+        </div>
+        
+        <!-- Section 1: BOT CONFIG -->
+        <div class="section">
+            <div class="section-title">⚙️ BOT CONFIGURATION</div>
+            
+            <div class="input-group">
+                <div class="input-label">TOKEN BOT</div>
+                <input type="text" 
+                       id="botToken" 
+                       class="input-field" 
+                       placeholder="1234567890:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw"
+                       maxlength="100">
+                <div class="counter">Panjang: <span id="tokenLength">0</span>/100</div>
+            </div>
+            
+            <div class="input-group">
+                <div class="input-label">OWNER BOT / TARGET CHAT</div>
+                <input type="text" 
+                       id="ownerId" 
+                       class="input-field" 
+                       placeholder="123456789 atau @username"
+                       maxlength="50">
+                <div class="counter">Panjang: <span id="ownerLength">0</span>/50</div>
+            </div>
+            
+            <button class="btn btn-save" onclick="simpanData()">
+                🔧 SIMPAN & CEK BOT
+            </button>
+            
+            <!-- Bot Info -->
+            <div id="botInfo" class="info-box" style="display:none;">
+                <div class="info-title">🤖 INFORMASI BOT</div>
+                <div class="info-row">
+                    <span class="info-label">Nama Bot:</span>
+                    <span class="info-value" id="currentBotName">-</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Username:</span>
+                    <span class="info-value" id="currentBotUsername">-</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">ID Bot:</span>
+                    <span class="info-value" id="currentBotId">-</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Token:</span>
+                    <span class="info-value" style="color:#00ff88;" id="currentBotToken">-</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Foto Profil:</span>
+                    <span class="info-value">
+                        <img id="botProfilePhoto" class="bot-photo" src="" alt="No Photo" style="display:none;">
+                        <span id="photoStatus">❌ Tidak ada foto</span>
+                    </span>
+                </div>
+            </div>
+            
+            <!-- Owner Info -->
+            <div id="ownerInfo" class="info-box" style="display:none;">
+                <div class="info-title">👤 INFORMASI OWNER</div>
+                <div class="info-row">
+                    <span class="info-label">Nama:</span>
+                    <span class="info-value" id="ownerName">-</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Username:</span>
+                    <span class="info-value" id="ownerUsername">@-</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">ID:</span>
+                    <span class="info-value" id="ownerIdDisplay">-</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Section 2: GANTI FOTO BOT - WITH EXPLANATION -->
+        <div class="section">
+            <div class="section-title">📷 GANTI FOTO PROFIL BOT</div>
+            
+            <div class="info-note">(Upload foto PNG/JPG maksimal 10MB, format persegi disarankan)</div>
+            
+            <!-- Photo Upload Area -->
+            <div class="photo-upload-area" id="uploadArea" onclick="document.getElementById('photoInput').click()">
+                <div class="upload-icon">📷</div>
+                <div class="upload-text">KLIK ATAU DROP FOTO DISINI</div>
+                <div class="upload-subtext">Format: PNG, JPG, JPEG (Maks. 10MB)</div>
+                <input type="file" 
+                       id="photoInput" 
+                       class="file-input" 
+                       accept=".jpg,.jpeg,.png,.gif" 
+                       onchange="handleFileSelect(event)">
+            </div>
+            
+            <!-- Photo Preview -->
+            <div class="preview-container" id="previewContainer">
+                <img id="photoPreview" class="photo-preview" src="" alt="Preview">
+                <div class="preview-info" id="previewInfo"></div>
+            </div>
+            
+            <button class="btn btn-photo" onclick="uploadBotPhoto()" id="uploadBtn" style="display:none;">
+                📤 UPLOAD FOTO KE BOT
+            </button>
+            
+            <!-- Explanation Box -->
+            <div class="explanation-box" id="explanationBox" style="display:none;">
+                <div class="explanation-title">KENAPA FOTO GAGAL SEBELUMNYA?</div>
+                <ul class="explanation-list">
+                    <li><strong>API Method Salah:</strong> Sebelumnya pakai <code>setUserProfilePhotos</code> yang untuk user biasa, bukan bot</li>
+                    <li><strong>Bot ≠ User:</strong> Bot punya API method berbeda dengan user biasa di Telegram</li>
+                    <li><strong>Parameter Chat ID:</strong> Harus mengirim chat_id yang benar (ID bot sendiri)</li>
+                    <li><strong>Format Foto:</strong> Foto harus format persegi (square) untuk tampilan optimal</li>
+                    <li><strong>Bot Permission:</strong> Bot harus punya permission untuk mengubah foto profilnya sendiri</li>
+                </ul>
+                
+                <div class="solution-box">
+                    <div class="solution-title">SOLUSI SEKARANG:</div>
+                    <ul class="solution-list">
+                        <li><strong>API Method Benar:</strong> Menggunakan <code>setChatPhoto</code> khusus untuk bot</li>
+                        <li><strong>Parameter Fix:</strong> chat_id = bot_id (ID bot sendiri)</li>
+                        <li><strong>Format Fix:</strong> Auto-convert ke format yang diterima Telegram</li>
+                        <li><strong>Error Handling:</strong> Debug info lebih detail jika gagal</li>
+                    </ul>
+                    
+                    <div class="api-method">
+                        API Method: <strong>setChatPhoto</strong><br>
+                        URL: https://api.telegram.org/bot[TOKEN]/setChatPhoto<br>
+                        Parameters: chat_id=[BOT_ID], photo=[FILE]
+                    </div>
+                </div>
+            </div>
+            
+            <div class="loading" id="photoLoading">
+                <div clas
